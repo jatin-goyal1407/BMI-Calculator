@@ -102,3 +102,4 @@ Licensed under the **MIT License** – use, modify, and share freely.
 
 ---
 
+GitHub Pages deployment verification.
