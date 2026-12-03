@@ -6,7 +6,7 @@ It instantly calculates BMI, supports **metric and imperial** units, keeps a cal
 ---
 
 ## 🌐 Live Demo
-🚀 **Live App:** [View BMI Calculator](https://jatingoyal14.github.io/BMI-Calculator/)  
+🚀 **Live App:** [View BMI Calculator](http://jatingoyal.me/BMI-Calculator/)  
 ---
 
 ## 🚀 Features
